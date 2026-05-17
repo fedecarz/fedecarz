@@ -11,9 +11,9 @@
 ## Projects
 
 - **volkit (Python):** Volatility Analytics and Risk Variance Premium library to analyze VRP by computing spreads between Implied and Realized Volatility. Implements Black-Scholes pricing, Newton-Raphson IV surface construction, and a basis-adjustment framework using VIX as a proxy to identify volatility regimes.
-- **volarb (Python):** Designed a Python toolkit for derivatives strategy backtesting and risk decomposition. Implements a daily delta-hedging pipeline on a long ATM SPY straddle, transaction-cost modeling for both options and
+- **volarb (Python):** Designed a Python toolkit for derivatives strategy backtesting and risk decomposition. Implements a daily delta-hedging pipeline on a ATM SPY straddles (long and short), transaction-cost modeling for both options and
 underlying, and a multi-component P&L attribution. Outputs include hedged-vs-unhedged comparison, equity curves, realized-vs-implied volatility analysis, and per-roll cycle decomposition.
-- **Options Pricing & ML Engine (In Development):** An engine leveraging Black-Scholes, Monte Carlo, and Binomial Trees to identify market mispricings and execute arbitrage strategies. Currently integrating Deep Learning algorithms to predict forward-looking realized volatility.
+- **Options Pricing & ML Engine:** An engine leveraging Black-Scholes, Monte Carlo, Binomial and Trinomial Trees to price vanilla and exotic options. The library is integrating a neural newtork to price European and American options (it will be expanded also for exotic options).
 
 ---
 
